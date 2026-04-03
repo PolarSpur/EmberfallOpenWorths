@@ -1,8 +1,20 @@
 {
   "Values": {
     "default": 1,
-    "Weapon_Axe_Adamantite": 100,
-    "Weapon_Club_Adamantite": 150,
+    "Weapon_Axe_Adamantite": 125,
+    "Weapon_Club_Adamantite": 125,
+    "Weapon_Battleaxe_Adamantite": 250,
+    "Weapon_Longsword_Adamantite": 140, 
+    "Weapon_Mace_Adamantite": 250, 
+    "Weapon_Shield_Adamantite": 175,
+    "Weapon_Shortbow_Adamantite": 200,
+    "Weapon_Sword_Adamantite": 200,
+    "Armor_Adamantite_Head": 180,
+    "Armor_Adamantite_Chest": 300,
+    "Armor_Adamantite_Hands": 215,
+    "Armor_Adamantite_Legs": 275,
+    "Tool_Pickaxe_Adamantite": 150,
+    "Ingredient_Bar_Adamantite": 50,
     "Ore_Adamantite": 25
   }
 }
